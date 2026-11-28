@@ -213,6 +213,11 @@ public sealed class DualModManifestAndSemVerTests
     [InlineData("npctalk")]
     [InlineData("Words")]
     [InlineData("words")]
+    [InlineData("StashTabAffinityByBaseItemType")]
+    [InlineData("WorldPopupIconTypes")]
+    [InlineData("Achievements")]
+    [InlineData("AchievementItems")]
+    [InlineData("AchievementItemRewards")]
     [InlineData("currencyitems")]
     [InlineData("itemvisualidentity")]
     public void ValidateManifest_AcceptsAllVerifiedAppendableRegistryTablesWithoutNc018(string tableName)
@@ -237,7 +242,7 @@ public sealed class DualModManifestAndSemVerTests
     }
 
     [Fact]
-    public void AppendableRegistryTables_ContainsAll22LiveVerifiedTables_AndClosesStats()
+    public void AppendableRegistryTables_ContainsAll27Tables_AndClosesStats()
     {
         string[] expected =
         [
@@ -262,10 +267,15 @@ public sealed class DualModManifestAndSemVerTests
             "MinimapIcons",
             "BuffVisuals",
             "NPCTalk",
-            "Words"
+            "Words",
+            "StashTabAffinityByBaseItemType",
+            "WorldPopupIconTypes",
+            "Achievements",
+            "AchievementItems",
+            "AchievementItemRewards"
         ];
 
-        Assert.Equal(22, DualModPackageValidator.AppendableRegistryTables.Count);
+        Assert.Equal(27, DualModPackageValidator.AppendableRegistryTables.Count);
         foreach (string table in expected)
         {
             Assert.Contains(table, DualModPackageValidator.AppendableRegistryTables, StringComparer.OrdinalIgnoreCase);

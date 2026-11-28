@@ -418,7 +418,7 @@ public static class DualModPackageValidator
 
 | Property | Summary |
 |---|---|
-| `public static readonly IReadOnlySet<string> AppendableRegistryTables = new HashSet<string>(StringComparer.OrdinalIgnoreCase)` | Tables verified appendable in 10-verification.md §5 and live 3.29.3c/3.29.3d testing (22 tables as of SDK 1.2.0). |
+| `public static readonly IReadOnlySet<string> AppendableRegistryTables = new HashSet<string>(StringComparer.OrdinalIgnoreCase)` | Tables verified appendable in 10-verification.md §5 and live 3.29.3c/3.29.3d testing (27 tables). |
 | `public static readonly IReadOnlySet<string> ClosedRegistryTables = new HashSet<string>(StringComparer.OrdinalIgnoreCase)` | Tables bound to compiled enums or fixed-size structures in 3.29 that cannot safely accept appended rows (`ItemClasses` compiled 103-entry enum; `Stats` fixed 23,362 / 0x5b42 rows where 0x5b43 is compiled `StatId::INVALID` across 35+ sites and 4 fixed-size tables OOB on `statId >= 0x5b43`). |
 
 **Methods:**

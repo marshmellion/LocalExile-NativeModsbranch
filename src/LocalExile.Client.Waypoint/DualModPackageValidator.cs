@@ -62,7 +62,14 @@ public static class DualModPackageValidator
         "MinimapIcons",
         "BuffVisuals",
         "NPCTalk",
-        "Words"
+        "Words",
+        // Rows appended to these load in the 3.29.3c client (LocalExile content packs: stash tab affinities, world popup
+        // icons, cosmetic notices); their merge through DatPatchMerger round-trips byte-exactly against 3.29.3d stock.
+        "StashTabAffinityByBaseItemType",
+        "WorldPopupIconTypes",
+        "Achievements",
+        "AchievementItems",
+        "AchievementItemRewards"
     };
 
     /// <summary>

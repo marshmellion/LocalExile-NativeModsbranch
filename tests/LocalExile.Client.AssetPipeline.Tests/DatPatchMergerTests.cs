@@ -13,8 +13,8 @@ public sealed class DatPatchMergerTests
     {
         Dat64SchemaRegistry schema = Dat64SchemaRegistry.LoadDefault329();
 
-        // All 22 live-verified appendable registry tables must be present in the bundled schema
-        Assert.Equal(22, Dat64SchemaRegistry.AppendableRegistryTables.Count);
+        // All 27 appendable registry tables must be present in the bundled schema
+        Assert.Equal(27, Dat64SchemaRegistry.AppendableRegistryTables.Count);
         foreach (string tableName in Dat64SchemaRegistry.AppendableRegistryTables)
         {
             Assert.True(schema.TryGetTable(tableName, out Dat64TableSchema? tbl), $"Missing schema for appendable table '{tableName}'.");
